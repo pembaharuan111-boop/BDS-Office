@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>BDS Office</title>
 <rect width="512" height="512" rx="112" fill="#10131a"/>
 <rect x="18" y="18" width="476" height="476" rx="100" fill="none" stroke="#d9b66f" stroke-width="12"/>
-<g fill="none" stroke="#d9b66f" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
-<path d="M250 100c-27-31-75-20-82 18-35-2-54 37-34 64-28 23-15 68 18 74-5 37 32 62 65 44 12 22 29 29 45 19V100Z"/>
-<path d="M262 100c27-31 75-20 82 18 35-2 54 37 34 64 28 23 15 68-18 74 5 37-32 62-65 44-12 22-29 29-45 19V100Z"/>
-<path d="M256 103v216M183 151l38 22m108-22-38 22M170 238l48 5m124-5-48 5M207 286l27-22m71 22-27-22"/>
+<g fill="none" stroke="#d9b66f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+<path d="M256 76c-25-26-69-16-77 18-31-6-55 22-43 51-28 15-28 56-2 72-12 29 7 58 36 60 4 28 35 43 59 26l27-20V94z"/>
+<path d="M256 76c25-26 69-16 77 18 31-6 55 22 43 51 28 15 28 56 2 72 12 29-7 58-36 60-4 28-35 43-59 26l-27-20V94z"/>
+<path d="M256 78v202M179 125c20 0 31 13 31 31m-71-11c19 8 25 23 18 40m34 15c20-4 32 7 34 24m108-99c-20 0-31 13-31 31m71-11c-19 8-25 23-18 40m-34 15c-20-4-32 7-34 24"/>
 </g>
-<text x="256" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="100" font-weight="900" letter-spacing="-5" fill="#d9b66f">BDS</text>
-<text x="256" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="8" fill="#f5f2ea">OFFICE</text>
+<text x="256" y="382" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" letter-spacing="-7" fill="#d9b66f">BDS</text>
+<text x="256" y="430" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" letter-spacing="8" fill="#f5f2ea">OFFICE</text>
 </svg>
