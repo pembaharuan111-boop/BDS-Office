@@ -2,23 +2,49 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // Read-only health endpoint: confirms the Worker is running and has
-    // the static-assets binding available. It does not call Supabase or AI.
+    // Read-only health endpoint: confirms the Worker can retrieve index.html
+    // from the static-assets binding. It does not call Supabase or any AI.
     if (url.pathname === "/_bds-health") {
-      return Response.json(
-        {
-          ok: true,
-          service: "BDS Office",
-          worker: "running",
-          assetsBinding: Boolean(env.ASSETS)
-        },
-        {
-          headers: {
-            "Cache-Control": "no-store",
-            "X-Content-Type-Options": "nosniff"
+      try {
+        const indexResponse = await env.ASSETS.fetch(
+          new URL("/index.html", request.url)
+        );
+        const healthy = indexResponse.ok;
+        return Response.json(
+          {
+            ok: healthy,
+            service: "BDS Office",
+            worker: "running",
+            assetsBinding: true,
+            indexStatus: indexResponse.status,
+            indexContentType: indexResponse.headers.get("content-type")
+          },
+          {
+            status: healthy ? 200 : 503,
+            headers: {
+              "Cache-Control": "no-store",
+              "X-Content-Type-Options": "nosniff"
+            }
           }
-        }
-      );
+        );
+      } catch (error) {
+        return Response.json(
+          {
+            ok: false,
+            service: "BDS Office",
+            worker: "running",
+            assetsBinding: false,
+            error: "Static asset check failed"
+          },
+          {
+            status: 503,
+            headers: {
+              "Cache-Control": "no-store",
+              "X-Content-Type-Options": "nosniff"
+            }
+          }
+        );
+      }
     }
 
     if (request.method !== "GET" && request.method !== "HEAD") {
