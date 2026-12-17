@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#10131a"/>
+<rect x="22" y="22" width="468" height="468" rx="96" fill="none" stroke="#d9b66f" stroke-width="12"/>
+<path d="M132 164h248M132 256h248M132 348h248" stroke="#d9b66f" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+<text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="116" font-weight="800" letter-spacing="-8" fill="#d9b66f">BDS</text>
+<text x="256" y="370" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="7" fill="#f5f2ea">OFFICE</text>
+</svg>
