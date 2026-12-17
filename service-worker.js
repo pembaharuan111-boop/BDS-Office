@@ -1,4 +1,4 @@
-const CACHE_NAME = "bds-office-shell-v2";
+const CACHE_NAME = "bds-office-shell-v3";
 const BASE = new URL("./", self.registration.scope);
 const SHELL = ["", "index.html", "manifest.webmanifest", "icons/bds-icon.svg"].map(path => new URL(path, BASE).href);
 const INDEX_URL = new URL("index.html", BASE).href;
