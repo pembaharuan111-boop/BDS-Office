@@ -11,6 +11,7 @@
   "background_color": "#10131a",
   "theme_color": "#10131a",
   "icons": [
-    { "src": "./icons/bds-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "./icons/bds-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icons/bds-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
   ]
 }
