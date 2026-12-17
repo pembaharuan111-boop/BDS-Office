@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "BDS Office — Brain Design Studio",
+  "short_name": "BDS Office",
+  "description": "Pusat operasional Brain Design Studio.",
+  "lang": "id-ID",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#10131a",
+  "theme_color": "#10131a",
+  "icons": [
+    { "src": "/icons/bds-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
