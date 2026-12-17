@@ -1,0 +1,4 @@
+# Keep deployment configuration and Worker source out of public assets.
+wrangler.jsonc
+.assetsignore
+src/
